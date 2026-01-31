@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+nav{
+    background-color: black;
+    color: white;
+    padding: 15px;
+
+}
+li,h1,ul{
+    display: inline;
+}
+ul{
+    margin-left: 60%;
+}
+li{
+    color: gray;
+}
+ul :hover{
+     color: white;
+     cursor: pointer;
+}
+input{
+    width: 60%;
+    padding: 15px;
+}
+.search{
+    padding: 50px;
+    text-align: center;
+    
+    
+}
+.bottle{
+    border-color: black;
+    margin-left: 20px;
+    border-style: solid;
+    display: inline-block;
+    width: 220px;
+    height: 350px;
+    align-items: center;
+    
+    
+}
+.bottle img{
+    width: 220px;
+    height: 220px;
+
+}
+.bottle img :hover{
+    width: 250px;
+}
+.products{
+    padding-left: 50px;
+}
+.bottle :hover{
+    background-color: black;
+    color: white;
+}
+.About{
+    text-align: center;
+    margin-top: 25px;
+    padding: 30px;
+}
+.contacts{
+    margin-top: 20px;
+    background-color: black;
+    color: white;
+
+}
